@@ -16,7 +16,7 @@
 </p>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tanmoy99&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tanmoy99&show_icons=true&theme=radical&hide_border=true" height="160" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmoy99&layout=compact&langs_count=6&theme=radical&hide_border=true" height="160" alt="Top languages" />
 </div>
 
