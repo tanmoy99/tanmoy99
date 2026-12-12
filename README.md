@@ -1,10 +1,30 @@
-# Hi, I'm Tanmoy 👋
+<h1 align="center">Hi, I'm Tanmoy 👋</h1>
 
-Master of IT (Cybersecurity) student at King's Own Institute, Sydney. I build full-stack web apps and AI tools, and I'm interested in security, SOC work and IT support.
+<p align="center">
+  Master of IT (Cybersecurity) student at King's Own Institute, Sydney.<br>
+  I build full-stack web apps and AI tools, and I'm interested in security, SOC work and IT support.
+</p>
 
-**Open to** graduate and entry-level roles in IT Support, Service Desk, SOC and Cybersecurity, from February 2027 (Tasmania).
+<p align="center">
+  <b>Open to</b> graduate and entry-level roles in IT Support, Service Desk, SOC and Cybersecurity, from February 2027 (Tasmania).
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/tanmoy-bhowmick/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanmoy-bhowmick/"><img src="https://img.shields.io/badge/LinkedIn-Tanmoy%20Bhowmick-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://cricmitra.com"><img src="https://img.shields.io/badge/Live%20project-CricMitra-16a34a?style=for-the-badge" alt="CricMitra" /></a>
+  <a href="https://chat.myiim.network"><img src="https://img.shields.io/badge/Live%20project-IIM%20AI%20Assistant-2563eb?style=for-the-badge" alt="IIM AI Assistant" /></a>
+</p>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tanmoy99&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmoy99&layout=compact&langs_count=6&theme=radical&hide_border=true" height="160" alt="Top languages" />
+</div>
+
+## Tech I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,python,java,php,laravel,mysql,postgres,tailwind,supabase,vercel,git&perline=8" alt="Tech stack" />
+</p>
 
 ## Featured projects
 
@@ -17,12 +37,9 @@ Master of IT (Cybersecurity) student at King's Own Institute, Sydney. I build fu
 | **Phishing Detection and Security Analytics** | Machine learning, NLP and anomaly detection compared on phishing emails and URLs | Python, scikit-learn, Jupyter | [Code](https://github.com/tanmoy99/phishing-detection-security-analytics) |
 | **Windows Server and Active Directory Lab** | Home lab for IT support practice: domain controller, DNS, OUs, SMB shares and help-desk style tickets | Windows Server 2025, VirtualBox | [Code](https://github.com/tanmoy99/windows-it-support-lab) |
 
-## Skills
+## Security and IT
 
-- **Web:** Next.js, React, TypeScript, Node.js, Tailwind CSS, Supabase, Laravel, PHP, SQL
-- **Security and IT:** Windows Server, Active Directory, Microsoft 365 (MS-900), networking, incident response, vulnerability assessment
-- **AI and data:** RAG chatbots, local LLMs (Ollama), Python, scikit-learn
-- **Also:** Java, Git and GitHub
+Windows Server, Active Directory, Microsoft 365 (MS-900), networking, incident response, vulnerability assessment, RAG and LLM security.
 
 ## More projects
 
